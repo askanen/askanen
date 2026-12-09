@@ -75,7 +75,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <line x1="0" y1="156.5" x2="840" y2="156.5" stroke="#d1d9e0"/>
 <text class="small" x="49.6" y="173">Jan 2026</text>
 <text class="small" x="121.1" y="173">Feb</text>
-<text class="small" x="185.8" y="173">Mar</text>
+<text class="small" x="185.7" y="173">Mar</text>
 <text class="small" x="257.3" y="173">Apr</text>
 <text class="small" x="326.5" y="173">May</text>
 <text class="small" x="398.1" y="173">Jun</text>
