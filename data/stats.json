@@ -1,0 +1,181 @@
+{
+ "login": "askanen",
+ "created_at": "2026-03-22T19:20:15Z",
+ "generated_at": "2026-12-09T12:08:19+00:00",
+ "commits": [
+  {
+   "repo": "SpikeHD/tauri-runtime-cef",
+   "date": "2026-12-05T04:40:44Z",
+   "languages": {
+    "Rust": 16
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T18:46:19Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T21:17:18Z",
+   "languages": {
+    "CSS": 13,
+    "TypeScript": 139,
+    "Java": 119,
+    "GN": 4,
+    "C++": 61,
+    "HTML": 1,
+    "C": 6
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T21:17:21Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T21:56:26Z",
+   "languages": {
+    "JavaScript": 1
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T21:56:26Z",
+   "languages": {
+    "GN": 5,
+    "C++": 106,
+    "C": 37,
+    "Python": 16,
+    "JavaScript": 1,
+    "TypeScript": 5,
+    "Java": 24,
+    "HTML": 1
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T22:17:20Z",
+   "languages": {
+    "C++": 9
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T22:21:59Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-05T22:49:45Z",
+   "languages": {
+    "GN": 15
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T00:27:40Z",
+   "languages": {
+    "C++": 32,
+    "C": 6
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T00:46:54Z",
+   "languages": {
+    "C++": 13
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T01:00:28Z",
+   "languages": {
+    "C++": 28
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T01:12:49Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T01:29:41Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T03:39:33Z",
+   "languages": {
+    "GN": 5,
+    "Java": 118,
+    "Python": 35,
+    "C++": 10
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T21:19:35Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-06T22:44:54Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-07T00:52:09Z",
+   "languages": {
+    "C++": 1
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-07T12:06:17Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-07T16:01:48Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-07T18:59:07Z",
+   "languages": {
+    "Java": 9,
+    "C++": 4
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-07T18:59:07Z",
+   "languages": {}
+  }
+ ],
+ "pull_requests": [
+  {
+   "repo": "SpikeHD/tauri-runtime-cef",
+   "date": "2026-12-05T04:43:49Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T11:58:11Z",
+   "merged": false
+  }
+ ],
+ "issues": [
+  {
+   "repo": "imputnet/helium",
+   "date": "2026-09-20T22:13:47Z"
+  },
+  {
+   "repo": "imputnet/helium",
+   "date": "2026-09-20T22:16:27Z"
+  }
+ ]
+}
