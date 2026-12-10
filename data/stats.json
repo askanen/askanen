@@ -1,13 +1,20 @@
 {
  "login": "askanen",
  "created_at": "2026-03-22T19:20:15Z",
- "generated_at": "2026-12-09T12:12:41+00:00",
+ "generated_at": "2026-12-10T18:54:11+00:00",
  "commits": [
   {
    "repo": "SpikeHD/tauri-runtime-cef",
    "date": "2026-12-05T04:40:44Z",
    "languages": {
     "Rust": 16
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-05T04:40:54Z",
+   "languages": {
+    "Rust": 136
    }
   },
   {
@@ -154,6 +161,45 @@
    "repo": "askanen/kromite",
    "date": "2026-12-07T18:59:07Z",
    "languages": {}
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T11:55:59Z",
+   "languages": {}
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T16:11:26Z",
+   "languages": {}
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T16:52:35Z",
+   "languages": {
+    "TypeScript": 3
+   }
+  },
+  {
+   "repo": "SpikeHD/shelter-plugins",
+   "date": "2026-12-09T17:53:52Z",
+   "languages": {
+    "TypeScript": 3
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T19:18:09Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-10T16:46:46Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-10T17:15:53Z",
+   "languages": {}
   }
  ],
  "pull_requests": [
@@ -165,7 +211,27 @@
   {
    "repo": "SpikeHD/Dorion",
    "date": "2026-12-09T11:58:11Z",
-   "merged": false
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T16:36:46Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T16:54:03Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/shelter-plugins",
+   "date": "2026-12-09T17:58:04Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-09T19:19:41Z",
+   "merged": true
   }
  ],
  "issues": [
@@ -176,6 +242,10 @@
   {
    "repo": "imputnet/helium",
    "date": "2026-09-20T22:16:27Z"
+  },
+  {
+   "repo": "chromiumembedded/cef",
+   "date": "2026-12-10T12:28:18Z"
   }
  ]
 }
