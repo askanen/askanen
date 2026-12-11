@@ -1,7 +1,7 @@
 {
  "login": "askanen",
  "created_at": "2026-03-22T19:20:15Z",
- "generated_at": "2026-12-10T21:02:35+00:00",
+ "generated_at": "2026-12-11T22:09:11+00:00",
  "commits": [
   {
    "repo": "SpikeHD/tauri-runtime-cef",
@@ -208,6 +208,84 @@
     "C++": 49,
     "GN": 2
    }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T20:50:50Z",
+   "languages": {
+    "Rust": 2
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T20:50:50Z",
+   "languages": {
+    "Rust": 7
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T20:50:50Z",
+   "languages": {
+    "Rust": 20
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T20:50:50Z",
+   "languages": {
+    "Rust": 3
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:06:31Z",
+   "languages": {
+    "TypeScript": 3
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:06:31Z",
+   "languages": {
+    "Rust": 9
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:06:31Z",
+   "languages": {
+    "Rust": 44
+   }
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:06:31Z",
+   "languages": {
+    "TypeScript": 4,
+    "Rust": 1
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-11T20:56:55Z",
+   "languages": {
+    "Java": 97,
+    "C++": 333,
+    "C": 49,
+    "HTML": 2,
+    "TypeScript": 87,
+    "GN": 57,
+    "CSS": 1,
+    "Python": 2
+   }
+  },
+  {
+   "repo": "SpikeHD/shelter-plugins",
+   "date": "2026-12-11T21:07:03Z",
+   "languages": {
+    "TypeScript": 9
+   }
   }
  ],
  "pull_requests": [
@@ -240,6 +318,36 @@
    "repo": "SpikeHD/Dorion",
    "date": "2026-12-09T19:19:41Z",
    "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:13:59Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:14:01Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:14:02Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:14:04Z",
+   "merged": true
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-11T19:20:05Z",
+   "merged": false
+  },
+  {
+   "repo": "SpikeHD/shelter-plugins",
+   "date": "2026-12-11T21:07:47Z",
+   "merged": true
   }
  ],
  "issues": [
@@ -254,6 +362,14 @@
   {
    "repo": "chromiumembedded/cef",
    "date": "2026-12-10T12:28:18Z"
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-10T21:07:13Z"
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "date": "2026-12-11T19:18:30Z"
   }
  ]
 }
