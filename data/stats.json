@@ -1,7 +1,7 @@
 {
  "login": "askanen",
  "created_at": "2026-03-22T19:20:15Z",
- "generated_at": "2026-12-11T22:09:11+00:00",
+ "generated_at": "2026-12-12T20:54:14+00:00",
  "commits": [
   {
    "repo": "SpikeHD/tauri-runtime-cef",
@@ -262,22 +262,22 @@
    "repo": "SpikeHD/Dorion",
    "date": "2026-12-10T21:06:31Z",
    "languages": {
-    "TypeScript": 4,
-    "Rust": 1
+    "Rust": 1,
+    "TypeScript": 4
    }
   },
   {
    "repo": "askanen/kromite",
    "date": "2026-12-11T20:56:55Z",
    "languages": {
-    "Java": 97,
-    "C++": 333,
     "C": 49,
-    "HTML": 2,
-    "TypeScript": 87,
-    "GN": 57,
+    "C++": 333,
     "CSS": 1,
-    "Python": 2
+    "GN": 57,
+    "HTML": 2,
+    "Java": 97,
+    "Python": 2,
+    "TypeScript": 87
    }
   },
   {
