@@ -1,7 +1,7 @@
 {
  "login": "askanen",
  "created_at": "2026-03-22T19:20:15Z",
- "generated_at": "2026-12-13T20:05:05+00:00",
+ "generated_at": "2026-12-14T22:58:26+00:00",
  "commits": [
   {
    "repo": "SpikeHD/tauri-runtime-cef",
@@ -303,11 +303,11 @@
    "repo": "askanen/kromite",
    "date": "2026-12-13T03:00:47Z",
    "languages": {
-    "Java": 125,
-    "C++": 1870,
     "C": 189,
+    "C++": 1870,
     "GN": 46,
     "HTML": 24,
+    "Java": 125,
     "TypeScript": 63
    }
   },
@@ -325,6 +325,736 @@
    "repo": "askanen/kromite",
    "date": "2026-12-13T19:20:42Z",
    "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T20:13:31Z",
+   "languages": {
+    "Rust": 28,
+    "Python": 81,
+    "Shell": 54
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T20:15:40Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T20:24:06Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:07:20Z",
+   "languages": {
+    "Rust": 604
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:07:20Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:25:52Z",
+   "languages": {
+    "Rust": 4528
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:30:02Z",
+   "languages": {
+    "Rust": 3541
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:30:39Z",
+   "languages": {
+    "Rust": 265
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:32:21Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:33:38Z",
+   "languages": {
+    "Rust": 171
+   }
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-13T21:37:42Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:43:12Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:47:42Z",
+   "languages": {
+    "Rust": 744
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:47:42Z",
+   "languages": {
+    "Rust": 1688
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:47:42Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:47:42Z",
+   "languages": {
+    "Rust": 58
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T21:52:14Z",
+   "languages": {
+    "Rust": 48
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:00:25Z",
+   "languages": {
+    "Rust": 3698
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:20:50Z",
+   "languages": {
+    "Rust": 1415
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:20:57Z",
+   "languages": {
+    "Rust": 212
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:20:57Z",
+   "languages": {
+    "Rust": 2458
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:28:53Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:28:57Z",
+   "languages": {
+    "Rust": 3500
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:30:06Z",
+   "languages": {
+    "Rust": 353
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T22:35:46Z",
+   "languages": {
+    "Rust": 6
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:02:05Z",
+   "languages": {
+    "Rust": 175
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:02:13Z",
+   "languages": {
+    "Rust": 52
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:02:13Z",
+   "languages": {
+    "Rust": 89
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:11:12Z",
+   "languages": {
+    "PowerShell": 88,
+    "Shell": 71
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:11:46Z",
+   "languages": {
+    "Rust": 12
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:11:46Z",
+   "languages": {
+    "Rust": 1068
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:11:46Z",
+   "languages": {
+    "Rust": 3598
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:26:27Z",
+   "languages": {
+    "Rust": 1069
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:32:14Z",
+   "languages": {
+    "Shell": 49
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:36:06Z",
+   "languages": {
+    "Rust": 226
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-13T23:46:24Z",
+   "languages": {
+    "Rust": 2578,
+    "Python": 1
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:04:00Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:09:36Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:13:05Z",
+   "languages": {
+    "Rust": 2133
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:13:20Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:15:40Z",
+   "languages": {
+    "Rust": 712
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:15:40Z",
+   "languages": {
+    "Rust": 25
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:18:25Z",
+   "languages": {
+    "Rust": 1046
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:19:06Z",
+   "languages": {
+    "Rust": 205,
+    "Python": 493
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:19:10Z",
+   "languages": {
+    "Rust": 256,
+    "Go": 398
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:23:04Z",
+   "languages": {
+    "Rust": 18
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:23:05Z",
+   "languages": {
+    "Rust": 658
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:24:22Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:24:26Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:25:47Z",
+   "languages": {
+    "Rust": 575
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:25:47Z",
+   "languages": {
+    "Rust": 24
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:28:09Z",
+   "languages": {
+    "Rust": 832
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:28:51Z",
+   "languages": {
+    "Rust": 2090,
+    "Python": 115
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:31:51Z",
+   "languages": {
+    "Rust": 1534,
+    "Go": 1404
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:31:51Z",
+   "languages": {
+    "Rust": 18
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:32:08Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:34:23Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:45:46Z",
+   "languages": {
+    "Rust": 55
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:47:07Z",
+   "languages": {
+    "Rust": 120
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:47:33Z",
+   "languages": {
+    "Rust": 121
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:49:31Z",
+   "languages": {
+    "Rust": 525
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:53:37Z",
+   "languages": {
+    "Rust": 1404
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:57:21Z",
+   "languages": {
+    "Rust": 239
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:58:20Z",
+   "languages": {
+    "Rust": 97
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T00:59:43Z",
+   "languages": {
+    "Rust": 97
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:02:43Z",
+   "languages": {
+    "Rust": 9
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:05:28Z",
+   "languages": {
+    "Rust": 385
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:06:39Z",
+   "languages": {
+    "Rust": 100
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:10:07Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:12:36Z",
+   "languages": {
+    "PowerShell": 40
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:12:36Z",
+   "languages": {
+    "Rust": 136
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:13:15Z",
+   "languages": {
+    "Rust": 247
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:13:26Z",
+   "languages": {
+    "Rust": 45
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:14:58Z",
+   "languages": {
+    "Rust": 1548
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:15:49Z",
+   "languages": {
+    "Rust": 416
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:15:54Z",
+   "languages": {
+    "Rust": 210
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:16:44Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T01:23:33Z",
+   "languages": {
+    "Rust": 11
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T18:46:15Z",
+   "languages": {
+    "Rust": 5
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T18:59:50Z",
+   "languages": {
+    "Rust": 28
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:24:32Z",
+   "languages": {
+    "Rust": 745
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:24:56Z",
+   "languages": {
+    "Go": 189
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:25:04Z",
+   "languages": {
+    "Rust": 573
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:25:15Z",
+   "languages": {
+    "Rust": 502
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:41:28Z",
+   "languages": {
+    "Rust": 708,
+    "Go": 121
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:42:47Z",
+   "languages": {
+    "Rust": 128
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:42:47Z",
+   "languages": {
+    "Rust": 178
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:44:01Z",
+   "languages": {
+    "Rust": 43
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:46:56Z",
+   "languages": {
+    "Rust": 55
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:47:04Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:47:04Z",
+   "languages": {
+    "Rust": 389
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:47:04Z",
+   "languages": {
+    "Rust": 25
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:49:09Z",
+   "languages": {
+    "Rust": 177
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:49:24Z",
+   "languages": {
+    "Rust": 789
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T19:51:22Z",
+   "languages": {
+    "Rust": 22
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:12:53Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:29:44Z",
+   "languages": {
+    "Rust": 164
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:30:32Z",
+   "languages": {
+    "Rust": 2604,
+    "Python": 1
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:32:27Z",
+   "languages": {
+    "Shell": 51,
+    "C": 374
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:32:33Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:32:33Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:32:33Z",
+   "languages": {
+    "JavaScript": 1141
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:37:02Z",
+   "languages": {
+    "JavaScript": 7
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:37:41Z",
+   "languages": {
+    "Rust": 3
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:37:42Z",
+   "languages": {
+    "Rust": 695
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:44:25Z",
+   "languages": {
+    "Rust": 206
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:44:25Z",
+   "languages": {
+    "Rust": 18
+   }
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:45:10Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/Lesslands",
+   "date": "2026-12-14T20:48:18Z",
+   "languages": {
+    "Rust": 150
+   }
   }
  ],
  "pull_requests": [
