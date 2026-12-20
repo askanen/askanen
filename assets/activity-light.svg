@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" role="img" aria-labelledby="t d">
 <title id="t">GitHub activity</title>
-<desc id="d">257 commits, 12 pull requests (11 merged) and 5 issues since I joined GitHub in March 2026. Over since March 2026: 6.6 commits per week, 29 per month; 0.3 pull requests per week, 1.3 per month. Last 4 weeks: 64 commits and 3 pull requests per week.</desc>
+<desc id="d">260 commits, 12 pull requests (11 merged) and 5 issues since I joined GitHub in March 2026. Over since March 2026: 6.7 commits per week, 29 per month; 0.3 pull requests per week, 1.3 per month. Last 4 weeks: 65 commits and 3 pull requests per week.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; font-variant-numeric: tabular-nums; }
 .title { font-size: 16px; font-weight: 600; }
@@ -17,8 +17,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
 </style>
 <text class="title" x="0" y="20">Activity since March 2026</text>
-<text class="small" x="840" y="20" text-anchor="end">Updated 19 Dec 2026</text>
-<text class="sub" x="0" y="42">257 commits, 12 pull requests (11 merged) and 5 issues since I joined GitHub in March 2026.</text>
+<text class="small" x="840" y="20" text-anchor="end">Updated 20 Dec 2026</text>
+<text class="sub" x="0" y="42">260 commits, 12 pull requests (11 merged) and 5 issues since I joined GitHub in March 2026.</text>
 <rect x="3.1" y="155" width="10.0" height="1" fill="#d1d9e0" opacity=".5"/>
 <rect x="19.2" y="155" width="10.0" height="1" fill="#d1d9e0" opacity=".5"/>
 <rect x="35.4" y="155" width="10.0" height="1" fill="#d1d9e0" opacity=".5"/>
@@ -68,32 +68,32 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <rect x="746.1" y="154" width="10.0" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="762.3" y="154" width="10.0" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="778.5" y="154" width="10.0" height="2" rx="1" fill="#d1d9e0"/>
-<rect class="bar" style="animation-delay:686ms" x="794.6" y="148.1" width="10.0" height="7.9" rx="2" fill="#94700c"><title>2 commits, week of 28 Nov 2026</title></rect>
-<circle cx="799.6" cy="140.1" r="3.5" fill="#1f2328"><title>1 pull request opened</title></circle>
-<rect class="bar" style="animation-delay:700ms" x="810.8" y="121.2" width="10.0" height="34.8" rx="2" fill="#94700c"><title>39 commits, week of 05 Dec 2026</title></rect>
-<circle cx="815.8" cy="113.2" r="3.5" fill="#1f2328"><title>11 pull requests opened</title></circle>
-<rect class="bar" style="animation-delay:714ms" x="826.9" y="74.0" width="10.0" height="82.0" rx="2" fill="#94700c"><title>216 commits, week of 12 Dec 2026</title></rect>
+<rect class="bar" style="animation-delay:686ms" x="794.6" y="133.6" width="10.0" height="22.4" rx="2" fill="#94700c"><title>16 commits, week of 29 Nov 2026</title></rect>
+<circle cx="799.6" cy="125.6" r="3.5" fill="#1f2328"><title>1 pull request opened</title></circle>
+<rect class="bar" style="animation-delay:700ms" x="810.8" y="125.9" width="10.0" height="30.1" rx="2" fill="#94700c"><title>29 commits, week of 06 Dec 2026</title></rect>
+<circle cx="815.8" cy="117.9" r="3.5" fill="#1f2328"><title>11 pull requests opened</title></circle>
+<rect class="bar" style="animation-delay:714ms" x="826.9" y="74.0" width="10.0" height="82.0" rx="2" fill="#94700c"><title>215 commits, week of 13 Dec 2026</title></rect>
 <line x1="0" y1="156.5" x2="840" y2="156.5" stroke="#d1d9e0"/>
-<text class="small" x="26.6" y="173">Jan 2026</text>
-<text class="small" x="98.2" y="173">Feb</text>
-<text class="small" x="162.8" y="173">Mar</text>
-<text class="small" x="234.3" y="173">Apr</text>
-<text class="small" x="303.6" y="173">May</text>
-<text class="small" x="375.1" y="173">Jun</text>
-<text class="small" x="444.3" y="173">Jul</text>
-<text class="small" x="515.9" y="173">Aug</text>
-<text class="small" x="587.4" y="173">Sep</text>
-<text class="small" x="656.6" y="173">Oct</text>
-<text class="small" x="728.2" y="173">Nov</text>
-<text class="small" x="797.4" y="173">Dec</text>
+<text class="small" x="24.3" y="173">Jan 2026</text>
+<text class="small" x="95.9" y="173">Feb</text>
+<text class="small" x="160.5" y="173">Mar</text>
+<text class="small" x="232.0" y="173">Apr</text>
+<text class="small" x="301.3" y="173">May</text>
+<text class="small" x="372.8" y="173">Jun</text>
+<text class="small" x="442.0" y="173">Jul</text>
+<text class="small" x="513.6" y="173">Aug</text>
+<text class="small" x="585.1" y="173">Sep</text>
+<text class="small" x="654.3" y="173">Oct</text>
+<text class="small" x="725.9" y="173">Nov</text>
+<text class="small" x="795.1" y="173">Dec</text>
 <rect x="0" y="186" width="9" height="9" rx="2" fill="#94700c"/>
 <text class="small" x="14" y="194">commits per week</text>
 <circle cx="126" cy="190.5" r="3.5" fill="#1f2328"/>
 <text class="small" x="135" y="194">pull request opened</text>
 <text class="label" x="0" y="236">Commits</text>
-<text x="150" y="236"><tspan class="num">6.6</tspan><tspan class="unit" dx="6">per week</tspan></text>
+<text x="150" y="236"><tspan class="num">6.7</tspan><tspan class="unit" dx="6">per week</tspan></text>
 <text x="330" y="236"><tspan class="num">29</tspan><tspan class="unit" dx="6">per month</tspan></text>
-<text x="510" y="236"><tspan class="num">64</tspan><tspan class="unit" dx="6">per week over the last 4 weeks</tspan></text>
+<text x="510" y="236"><tspan class="num">65</tspan><tspan class="unit" dx="6">per week over the last 4 weeks</tspan></text>
 <text class="label" x="0" y="270">Pull requests</text>
 <text x="150" y="270"><tspan class="num">0.3</tspan><tspan class="unit" dx="6">per week</tspan></text>
 <text x="330" y="270"><tspan class="num">1.3</tspan><tspan class="unit" dx="6">per month</tspan></text>
