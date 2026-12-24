@@ -18,6 +18,7 @@ ASSETS = ROOT / "assets"
 
 WIDTH = 840
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
+ACTIVITY_WEEKS = 12
 MAX_LINES_PER_COMMIT = 500  # one huge mechanical commit must not decide the languages
 
 # Honey yellow from the Kromite logo (#D1AC3C), adjusted per theme for contrast.
@@ -86,11 +87,34 @@ text {{ font-family: {FONT}; fill: {t['fg']}; font-variant-numeric: tabular-nums
 """
 
 
+def kromite_card(stats, theme):
+    t = THEMES[theme]
+    k = stats["kromite"]
+    released = parse_time(k["released_at"])
+    date = f"{released.day} {released:%b %Y}"
+    columns = [
+        (0, k["version"], "Latest release", date),
+        (330, f"{k['downloads']:,}", "Downloads", f"across {plural(k['releases'], 'release')}"),
+        (600, f"{k['stars']:,}", "Stars", "on GitHub"),
+    ]
+    body = [f'<rect x="0" y="0" width="{WIDTH}" height="3" rx="1.5" fill="{t["accent"]}"/>']
+    for x, value, label, detail in columns:
+        body += [
+            f'<text class="label" x="{x}" y="32">{label}</text>',
+            f'<text class="big" x="{x}" y="66">{escape(value)}</text>',
+            f'<text class="sub" x="{x}" y="88">{escape(detail)}</text>',
+        ]
+    desc = (f"Latest release {k['version']}, {date}. {k['downloads']:,} downloads across "
+            f"{plural(k['releases'], 'release')}. {plural(k['stars'], 'star')} on GitHub.")
+    style = f".big {{ font-size: 30px; font-weight: 600; fill: {t['accent']}; }}"
+    return svg(WIDTH, 98, "Kromite in numbers", desc, theme, "\n".join(body), style)
+
+
 def activity_card(stats, theme):
     t = THEMES[theme]
     now = parse_time(stats["generated_at"])
     joined = parse_time(stats["created_at"])
-    start = max(now - dt.timedelta(days=365), joined)
+    start = max(now - dt.timedelta(weeks=ACTIVITY_WEEKS), joined)
     days = max((now - start).total_seconds() / 86400, 1)
     weeks, months = days / 7, days / (365.25 / 12)
     recent = now - dt.timedelta(days=28)
@@ -108,8 +132,8 @@ def activity_card(stats, theme):
     c_week, c_month, c_recent = rates(commits)
     p_week, p_month, p_recent = rates(prs)
 
-    # 52 weekly buckets, oldest first, the last one ending now.
-    buckets = 52
+    # Weekly buckets, oldest first, the last one ending now.
+    buckets = ACTIVITY_WEEKS
     first = now - dt.timedelta(weeks=buckets)
     counts, pr_weeks = [0] * buckets, [0] * buckets
     for d in commits:
@@ -120,10 +144,7 @@ def activity_card(stats, theme):
             pr_weeks[min(int((d - first).days // 7), buckets - 1)] += 1
     peak = max(counts) or 1
 
-    if (now - joined).days >= 365:
-        heading = "Activity over the last 12 months"
-    else:
-        heading = f"Activity since {month_year(joined)}"
+    heading = f"Activity over the last {ACTIVITY_WEEKS} weeks"
     summary = (f"{plural(len(commits), 'commit')}, {plural(len(prs), 'pull request')}"
                f"{f' ({merged} merged)' if prs else ''} and {plural(issues, 'issue')}"
                f" since I joined GitHub in {month_year(joined)}.")
@@ -137,7 +158,7 @@ def activity_card(stats, theme):
     # Weekly commits: the one animated element.
     top, base = 74, 156
     step = WIDTH / buckets
-    bar_w = step * 0.62
+    bar_w = step * 0.5
     for i in range(buckets):
         x = i * step + (step - bar_w) / 2
         week_start = first + dt.timedelta(weeks=i)
@@ -186,8 +207,7 @@ def activity_card(stats, theme):
     body += row(base + 114, "Pull requests", p_week, p_month, p_recent)
     height = base + 124
 
-    period = "the last 12 months" if (now - joined).days >= 365 else f"since {month_year(joined)}"
-    desc = (f"{summary} Over {period}: {fmt(c_week)} commits per week, {fmt(c_month)} per month; "
+    desc = (f"{summary} Over the last {ACTIVITY_WEEKS} weeks: {fmt(c_week)} commits per week, {fmt(c_month)} per month; "
             f"{fmt(p_week)} pull requests per week, {fmt(p_month)} per month. Last 4 weeks: "
             f"{fmt(c_recent)} commits and {fmt(p_recent)} pull requests per week.")
     style = """
@@ -284,6 +304,8 @@ def main():
     stats = json.loads(STATS_FILE.read_text())
     ASSETS.mkdir(exist_ok=True)
     for theme in THEMES:
+        if stats.get("kromite"):
+            (ASSETS / f"kromite-{theme}.svg").write_text(kromite_card(stats, theme))
         (ASSETS / f"activity-{theme}.svg").write_text(activity_card(stats, theme))
         (ASSETS / f"contributions-{theme}.svg").write_text(contributions_card(stats, theme))
     print("cards written to", ASSETS.relative_to(ROOT))

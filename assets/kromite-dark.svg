@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="98" viewBox="0 0 840 98" role="img" aria-labelledby="t d">
+<title id="t">Kromite in numbers</title>
+<desc id="d">Latest release 159.0.8154.115, 23 Dec 2026. 2,735 downloads across 9 releases. 59 stars on GitHub.</desc>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; font-variant-numeric: tabular-nums; }
+.title { font-size: 16px; font-weight: 600; }
+.sub { font-size: 13px; fill: #9198a1; }
+.small { font-size: 11px; fill: #9198a1; }
+.label { font-size: 14px; font-weight: 600; }
+.num { font-size: 20px; font-weight: 600; }
+.unit { font-size: 13px; fill: #9198a1; }
+.name { font-size: 14px; }
+.owner { fill: #9198a1; }
+.big { font-size: 30px; font-weight: 600; fill: #dbb54a; }
+</style>
+<rect x="0" y="0" width="840" height="3" rx="1.5" fill="#dbb54a"/>
+<text class="label" x="0" y="32">Latest release</text>
+<text class="big" x="0" y="66">159.0.8154.115</text>
+<text class="sub" x="0" y="88">23 Dec 2026</text>
+<text class="label" x="330" y="32">Downloads</text>
+<text class="big" x="330" y="66">2,735</text>
+<text class="sub" x="330" y="88">across 9 releases</text>
+<text class="label" x="600" y="32">Stars</text>
+<text class="big" x="600" y="66">59</text>
+<text class="sub" x="600" y="88">on GitHub</text>
+</svg>

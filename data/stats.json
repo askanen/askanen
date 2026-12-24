@@ -1,7 +1,15 @@
 {
  "login": "askanen",
  "created_at": "2026-03-22T19:20:15Z",
- "generated_at": "2026-12-23T12:29:53+00:00",
+ "generated_at": "2026-12-24T11:28:47+00:00",
+ "kromite": {
+  "repo": "askanen/kromite",
+  "stars": 59,
+  "version": "159.0.8154.115",
+  "released_at": "2026-12-23T08:39:49Z",
+  "releases": 9,
+  "downloads": 2735
+ },
  "commits": [
   {
    "repo": "SpikeHD/tauri-runtime-cef",
@@ -1775,15 +1783,20 @@
    "repo": "askanen/kromite",
    "date": "2026-12-23T08:14:10Z",
    "languages": {
-    "GN": 44,
-    "C++": 435,
     "C": 124,
+    "C++": 435,
+    "GN": 44,
     "TypeScript": 45
    }
   },
   {
    "repo": "askanen/kromite",
    "date": "2026-12-23T08:14:18Z",
+   "languages": {}
+  },
+  {
+   "repo": "askanen/kromite",
+   "date": "2026-12-23T13:24:00Z",
    "languages": {}
   }
  ],

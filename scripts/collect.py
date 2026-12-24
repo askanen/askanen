@@ -41,6 +41,8 @@ EXTENSIONS = {
 }
 FILENAMES = {"Dockerfile": "Dockerfile", "Makefile": "Makefile", "CMakeLists.txt": "CMake"}
 SKIP_PATH = re.compile(r"(^|/)(third_party|vendor|node_modules|dist|build/out)/")
+PACKAGE = re.compile(r"\.(apk|zip|tar\.gz|rpm|deb)$")
+RELEASE_VERSION = re.compile(r"^v?(\d+(?:\.\d+)+)")
 INNER_FILE = re.compile(r"^diff --git a/(\S+) b/(\S+)")
 
 
@@ -179,6 +181,27 @@ def commit_languages(gh, repo, sha, fallback):
     return langs
 
 
+def fetch_project(gh, repo):
+    info, _ = gh.request(f"{API}/repos/{repo}")
+    if info is None:
+        return None
+    releases = [r for page in gh.paginate(f"{API}/repos/{repo}/releases?per_page=100")
+                for r in page if not r["draft"] and not r["prerelease"]]
+    if not releases:
+        return None
+    latest = max(releases, key=lambda r: r["published_at"])
+    version = RELEASE_VERSION.match(latest["tag_name"])
+    return {
+        "repo": repo,
+        "stars": info["stargazers_count"],
+        "version": version.group(1) if version else latest["tag_name"],
+        "released_at": latest["published_at"],
+        "releases": len(releases),
+        "downloads": sum(a["download_count"] for r in releases for a in r["assets"]
+                         if PACKAGE.search(a["name"])),
+    }
+
+
 def main():
     token = os.environ.get("GITHUB_TOKEN")
     login = os.environ.get("GH_USER")
@@ -221,6 +244,7 @@ def main():
         "login": login,
         "created_at": user["createdAt"],
         "generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        "kromite": fetch_project(gh, f"{login}/kromite"),
         "commits": sorted(commits.values(), key=lambda c: c["date"]),
         "pull_requests": sorted(
             ({"repo": p["repository"]["nameWithOwner"], "date": p["createdAt"], "merged": p["merged"]} for p in prs),
