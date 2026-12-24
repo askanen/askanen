@@ -2,7 +2,7 @@
 
 I've been passionate about code since I was very young. I love innovation and open source.
 
-<img src="assets/kromite.png" width="112" align="left" hspace="16" alt="Kromite logo">
+<img src="assets/kromite-christmas.png" width="140" align="left" hspace="16" alt="Kromite logo">
 
 ### [Kromite](https://github.com/askanen/kromite)
 
