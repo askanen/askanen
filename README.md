@@ -1,5 +1,7 @@
 ## Hi, I'm Askanen
 
+🎄 **Merry Christmas and happy holidays!** 🎄
+
 I've been passionate about code since I was very young. I love innovation and open source.
 
 <img src="assets/kromite-christmas.png" width="140" align="left" hspace="16" alt="Kromite logo">
