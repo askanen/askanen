@@ -10,6 +10,8 @@ If you use one of my open source projects and can comfortably afford it, you can
 > **No unsolicited marketing.** My public email address is there for my open source projects only. I do not consent to receiving commercial prospecting of any kind (sales, recruitment, SEO, partnerships…), and I object to my data being used for that purpose (GDPR, art. 21). Any such message will be brought before the competent court.
 >
 > **Humans only.** Any email sent to me must be written entirely by a human. Any processing of my email address by AI or an automated script (collection, enrichment, writing, sending…) is strictly forbidden.
+>
+> **Security and encryption.** You can email me about a severe security issue if you would rather not open a public issue or go through GitHub. Please use end-to-end encryption if possible: my mailbox is hosted by Tuta, so a Tuta address works automatically; from Proton Mail, send a password-protected message and share the password through another channel.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
