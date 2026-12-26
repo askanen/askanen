@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="98" viewBox="0 0 840 98" role="img" aria-labelledby="t d">
 <title id="t">Kromite in numbers</title>
-<desc id="d">Latest release 159.0.8154.115, 23 Dec 2026. 2,906 downloads across 9 releases. 63 stars on GitHub.</desc>
+<desc id="d">Latest release 159.0.8154.115, 23 Dec 2026. 3,067 downloads across 9 releases. 65 stars on GitHub.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; font-variant-numeric: tabular-nums; }
 .title { font-size: 16px; font-weight: 600; }
@@ -18,9 +18,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text class="big" x="0" y="66">159.0.8154.115</text>
 <text class="sub" x="0" y="88">23 Dec 2026</text>
 <text class="label" x="330" y="32">Downloads</text>
-<text class="big" x="330" y="66">2,906</text>
+<text class="big" x="330" y="66">3,067</text>
 <text class="sub" x="330" y="88">across 9 releases</text>
 <text class="label" x="600" y="32">Stars</text>
-<text class="big" x="600" y="66">63</text>
+<text class="big" x="600" y="66">65</text>
 <text class="sub" x="600" y="88">on GitHub</text>
 </svg>
