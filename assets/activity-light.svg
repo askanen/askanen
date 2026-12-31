@@ -17,7 +17,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
 </style>
 <text class="title" x="0" y="20">Activity over the last 12 weeks</text>
-<text class="small" x="840" y="20" text-anchor="end">Updated 30 Dec 2026</text>
+<text class="small" x="840" y="20" text-anchor="end">Updated 31 Dec 2026</text>
 <text class="sub" x="0" y="42">272 commits, 12 pull requests (11 merged) and 5 issues since I joined GitHub in March 2026.</text>
 <rect x="17.5" y="154" width="35.0" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="87.5" y="154" width="35.0" height="2" rx="1" fill="#d1d9e0"/>
@@ -27,15 +27,15 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <rect x="367.5" y="154" width="35.0" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="437.5" y="154" width="35.0" height="2" rx="1" fill="#d1d9e0"/>
 <rect x="507.5" y="154" width="35.0" height="2" rx="1" fill="#d1d9e0"/>
-<rect class="bar" style="animation-delay:112ms" x="577.5" y="129.5" width="35.0" height="26.5" rx="2" fill="#94700c"><title>24 commits, week of 02 Dec 2026</title></rect>
-<circle cx="595.0" cy="121.5" r="3.5" fill="#1f2328"><title>2 pull requests opened</title></circle>
-<rect class="bar" style="animation-delay:126ms" x="647.5" y="74.0" width="35.0" height="82.0" rx="2" fill="#94700c"><title>230 commits, week of 09 Dec 2026</title></rect>
-<circle cx="665.0" cy="66.0" r="3.5" fill="#1f2328"><title>10 pull requests opened</title></circle>
-<rect class="bar" style="animation-delay:140ms" x="717.5" y="136.5" width="35.0" height="19.5" rx="2" fill="#94700c"><title>13 commits, week of 16 Dec 2026</title></rect>
-<rect class="bar" style="animation-delay:154ms" x="787.5" y="143.9" width="35.0" height="12.1" rx="2" fill="#94700c"><title>5 commits, week of 23 Dec 2026</title></rect>
+<rect class="bar" style="animation-delay:112ms" x="577.5" y="127.1" width="35.0" height="28.9" rx="2" fill="#94700c"><title>28 commits, week of 03 Dec 2026</title></rect>
+<circle cx="595.0" cy="119.1" r="3.5" fill="#1f2328"><title>6 pull requests opened</title></circle>
+<rect class="bar" style="animation-delay:126ms" x="647.5" y="74.0" width="35.0" height="82.0" rx="2" fill="#94700c"><title>226 commits, week of 10 Dec 2026</title></rect>
+<circle cx="665.0" cy="66.0" r="3.5" fill="#1f2328"><title>6 pull requests opened</title></circle>
+<rect class="bar" style="animation-delay:140ms" x="717.5" y="133.5" width="35.0" height="22.5" rx="2" fill="#94700c"><title>17 commits, week of 17 Dec 2026</title></rect>
+<rect class="bar" style="animation-delay:154ms" x="787.5" y="150.5" width="35.0" height="5.5" rx="2" fill="#94700c"><title>1 commit, week of 24 Dec 2026</title></rect>
 <line x1="0" y1="156.5" x2="840" y2="156.5" stroke="#d1d9e0"/>
-<text class="small" x="244.6" y="173">Nov</text>
-<text class="small" x="544.6" y="173">Dec</text>
+<text class="small" x="234.5" y="173">Nov</text>
+<text class="small" x="534.5" y="173">Dec</text>
 <rect x="0" y="186" width="9" height="9" rx="2" fill="#94700c"/>
 <text class="small" x="14" y="194">commits per week</text>
 <circle cx="126" cy="190.5" r="3.5" fill="#1f2328"/>
