@@ -1,6 +1,6 @@
 ## Hi, I'm Askanen
 
-🎄 **Merry Christmas and happy holidays!** 🎄
+🎆 **Happy New Year 2027!** 🎆
 
 I've been passionate about code since I was very young. I love innovation and open source.
 
